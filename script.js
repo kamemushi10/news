@@ -5629,22 +5629,28 @@ this.options.skip = this.state.contact == 2
           "label": "3. あなたの現在の職業・身分をお答えください。",
           "options": [
             {
-              "label": "中学生・高校生"
+              "label": "中学生・高校生",
+              "coding": "1"
             },
             {
-              "label": "大学生・大学院生"
+              "label": "大学生・大学院生",
+              "coding": "2"
             },
             {
-              "label": "会社員・公務員"
+              "label": "会社員・公務員",
+              "coding": "3"
             },
             {
-              "label": "自営業・フリーランス"
+              "label": "自営業・フリーランス",
+              "coding": "4"
             },
             {
-              "label": "パート・アルバイト"
+              "label": "パート・アルバイト",
+              "coding": "5"
             },
             {
-              "label": "その他"
+              "label": "その他",
+              "coding": "6"
             }
           ],
           "name": "occupation"
