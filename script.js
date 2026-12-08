@@ -4221,7 +4221,7 @@ this.state.participantID = participantID;
             {
               "required": true,
               "type": "radio",
-              "label": "1. あなたは、李在明（イ・ジェミョン）大統領に対してどのような印象を持っていますか。",
+              "label": "1. あなたは、韓国の李在明（イ・ジェミョン）大統領に対してどのような印象を持っていますか。",
               "options": [
                 {
                   "label": "1. 非常に良い",
@@ -4249,7 +4249,7 @@ this.state.participantID = participantID;
             {
               "required": true,
               "type": "radio",
-              "label": "2. あなたは、ドナルド・トランプ大統領に対してどのような印象を持っていますか。",
+              "label": "2. あなたは、アメリカのドナルド・トランプ大統領に対してどのような印象を持っていますか。",
               "options": [
                 {
                   "label": "1. 非常に良い",
@@ -4277,7 +4277,7 @@ this.state.participantID = participantID;
             {
               "required": true,
               "type": "radio",
-              "label": "3. あなたは、習近平国家主席に対してどのような印象を持っていますか。",
+              "label": "3. あなたは、中国の習近平国家主席に対してどのような印象を持っていますか。",
               "options": [
                 {
                   "label": "1. 非常に良い",
