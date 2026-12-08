@@ -180,7 +180,9 @@ this.state.participantID = participantID;
       "responses": {
         "": ""
       },
-      "parameters": {},
+      "parameters": {
+        "condition": "pre_pos"
+      },
       "messageHandlers": {},
       "title": "Sequence1",
       "skip": "${this.state.participantID % 4 !== 0}",
@@ -1179,7 +1181,9 @@ this.state.participantID = participantID;
       "responses": {
         "": ""
       },
-      "parameters": {},
+      "parameters": {
+        "condition": "pre_neg"
+      },
       "messageHandlers": {},
       "title": "Sequence2",
       "skip": "${this.state.participantID % 4 !== 1}",
@@ -2179,7 +2183,9 @@ this.state.participantID = participantID;
       "responses": {
         "": ""
       },
-      "parameters": {},
+      "parameters": {
+        "condition": "post_pos"
+      },
       "messageHandlers": {},
       "title": "Sequence3",
       "skip": "${this.state.participantID % 4 !== 2}",
@@ -3178,7 +3184,9 @@ this.state.participantID = participantID;
       "responses": {
         "": ""
       },
-      "parameters": {},
+      "parameters": {
+        "condition": "post_neg"
+      },
       "messageHandlers": {},
       "title": "Sequence4",
       "skip": "${this.state.participantID % 4 !== 3}",
