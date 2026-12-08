@@ -5576,6 +5576,110 @@ this.options.skip = this.state.contact == 2
           "parameters": {},
           "messageHandlers": {},
           "title": "Kpop5"
+        },
+        {
+          "type": "lab.html.Page",
+          "items": [
+            {
+              "type": "text",
+              "title": "海外エンターテインメント・メディア利用に関する質問",
+              "content": "引き続き、同じK-POPアーティストに対して普段あなたが抱いている印象や感覚について、最も当てはまるものを1つずつお選びください。"
+            },
+            {
+              "required": true,
+              "type": "radio",
+              "label": "25. その人について、「韓国人である」と強く意識する。",
+              "options": [
+                {
+                  "label": "1. 非常に当てはまる",
+                  "coding": "1"
+                },
+                {
+                  "label": "2. やや当てはまる",
+                  "coding": "2"
+                },
+                {
+                  "label": "3. どちらともいえない",
+                  "coding": "3"
+                },
+                {
+                  "label": "4. あまり当てはまらない",
+                  "coding": "4"
+                },
+                {
+                  "label": "5. 全く当てはまらない",
+                  "coding": "5"
+                }
+              ],
+              "name": "korea_identity_1"
+            },
+            {
+              "required": true,
+              "type": "radio",
+              "label": "26. その人の魅力は、韓国の文化やバックグラウンドと深く結びついていると感じる。",
+              "options": [
+                {
+                  "label": "1. 非常に当てはまる",
+                  "coding": "1"
+                },
+                {
+                  "label": "2. やや当てはまる",
+                  "coding": "2"
+                },
+                {
+                  "label": "3. どちらともいえない",
+                  "coding": "3"
+                },
+                {
+                  "label": "4. あまり当てはまらない",
+                  "coding": "4"
+                },
+                {
+                  "label": "5. 全く当てはまらない",
+                  "coding": "5"
+                }
+              ],
+              "name": "korea_identity_2"
+            },
+            {
+              "required": true,
+              "type": "radio",
+              "label": "27. その人を応援すること（見ること）で、韓国という国への関心や親しみが高まっていると感じる。",
+              "options": [
+                {
+                  "label": "1. 非常に当てはまる",
+                  "coding": "1"
+                },
+                {
+                  "label": "2. やや当てはまる",
+                  "coding": "2"
+                },
+                {
+                  "label": "3. どちらともいえない",
+                  "coding": "3"
+                },
+                {
+                  "label": "4. あまり当てはまらない",
+                  "coding": "4"
+                },
+                {
+                  "label": "5. 全く当てはまらない",
+                  "coding": "5"
+                }
+              ],
+              "name": "korea_identity_3"
+            }
+          ],
+          "scrollTop": true,
+          "submitButtonText": "次へ",
+          "submitButtonPosition": "right",
+          "files": {},
+          "responses": {
+            "": ""
+          },
+          "parameters": {},
+          "messageHandlers": {},
+          "title": "Kpop6"
         }
       ]
     },
